@@ -1,0 +1,10 @@
+{
+  "extends": "./packages/config/tsconfig.base.json",
+  "files": [],
+  "references": [
+    { "path": "./apps/game" },
+    { "path": "./apps/web" },
+    { "path": "./packages/database" },
+    { "path": "./packages/config" }
+  ]
+}

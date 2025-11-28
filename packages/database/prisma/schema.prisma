@@ -1,0 +1,38 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            Int      @id @default(autoincrement())
+  username      String   @unique
+  password_hash String
+  auth_token    String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  funkeys       Funkey[]
+  cribs         Crib[]
+}
+
+model Funkey {
+  id        Int      @id @default(autoincrement())
+  funkeyId  String // The specific funkey ID/Type
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id])
+  createdAt DateTime @default(now())
+
+  @@unique([userId, funkeyId])
+}
+
+model Crib {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id])
+  layoutXml String // XML data for the room
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

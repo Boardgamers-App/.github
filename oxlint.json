@@ -1,0 +1,7 @@
+{
+  "rules": {
+    "correctness/no-unused-variables": "warn",
+    "style/no-var": "error",
+    "style/prefer-const": "warn"
+  }
+}

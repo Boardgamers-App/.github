@@ -1,0 +1,12 @@
+{
+  "name": "@funkeys/database",
+  "version": "0.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@funkeys/config": "workspace:*",
+    "@prisma/client": "5.19.1"
+  },
+  "devDependencies": {
+    "prisma": "5.19.1"
+  }
+}

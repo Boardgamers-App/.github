@@ -1,0 +1,14 @@
+{
+  "name": "ub-funkeys-emulator",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest",
+    "oxlint": "^1.30.0",
+    "typescript": "^5.0.0"
+  }
+}
